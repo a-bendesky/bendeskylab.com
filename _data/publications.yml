@@ -9,6 +9,7 @@
 #   details: "2026 Jan 1;12(3):456-789"      # optional: volume, pages, date
 #   year: 2026
 #   url: https://doi.org/10.xxxx/xxxxx         # link to the journal page
+#   pmc: PMC1234567                            # optional: PubMed Central ID
 #   pdf: 2026-lastname-journal.pdf             # optional: file in assets/pdfs/
 #   supplement: 2026-lastname-journal-supplement.pdf   # optional 2nd button
 #   supplement_label: "Extended data"          # optional: button text (default "Supplement")
@@ -42,6 +43,7 @@
   details: "2026 Feb 26"
   year: 2026
   url: https://doi.org/10.1093/genetics/iyag049
+  pmc: PMC12987707
   pdf: 2026-krupa-genetics.pdf
 
 - title: "Coordination and persistence of aggressive visual communication in Siamese fighting fish"
@@ -50,6 +52,7 @@
   details: "2025 Jan 28;44(1):115208"
   year: 2025
   url: https://www.cell.com/cell-reports/fulltext/S2211-1247(24)01559-6
+  pmc: PMC11837226
   pdf: 2025-everett-cellreports.pdf
   supplement: 2025-everett-cellreports-supplement.pdf
   coverage:
@@ -72,6 +75,7 @@
   details: "2024 May 30"
   year: 2024
   url: https://doi.org/10.1038/s41586-024-07423-y
+  pmc: PMC11329292
   pdf: 2024-niepoth-nature.pdf
   coverage:
     - text: "News and Views: Tollkuhn J. Parental-care puzzle in mice solved by thinking outside the brain. Nature. 2024;629:1006-1008."
@@ -91,6 +95,7 @@
   details: "2023 Nov 22"
   year: 2023
   url: https://academic.oup.com/g3journal/advance-article/doi/10.1093/g3journal/jkad267/7441603
+  pmc: PMC10849328
   pdf: 2023-bendesky-g3.pdf
   coverage:
     - text: "Miriam Bergeret. Scientists pinpoint the fight in fighting chickens. Genes to Genomes. April 4, 2024."
@@ -109,6 +114,7 @@
   details: "2023 Jul 21;5:1167093"
   year: 2023
   url: https://www.frontiersin.org/articles/10.3389/fgeed.2023.1167093/full
+  pmc: PMC10401044
   pdf: 2023-palmiotti-frontgenomeed.pdf
 
 - title: "Post-mating parental behavior trajectories differ across four species of deer mice"
@@ -117,6 +123,7 @@
   details: "2022 Oct 17;17(10)"
   year: 2022
   url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0276052
+  pmc: PMC9576063
   pdf: 2022-khadraoui-plosone.pdf
 
 - title: "Sexual Dimorphism in Brain and Behavior"
@@ -132,6 +139,7 @@
   details: "2022 Jun 29"
   year: 2022
   url: https://doi.org/10.1111/1755-0998.13680
+  pmc: PMC9796703
   pdf: 2022-runge-molecolresour.pdf
 
 - title: "Care and use of Siamese fighting fish (Betta splendens) for research"
@@ -140,6 +148,7 @@
   details: "2022 Jun 14;72(3):169-180"
   year: 2022
   url: https://doi.org/10.30802/AALAS-CM-22-000051
+  pmc: PMC9334006
   pdf: 2022-lichak-compmed.pdf
 
 - title: "Genomic consequences of domestication of the Siamese fighting fish"
@@ -148,6 +157,7 @@
   details: "2022 Mar 11;8(10):abm4950"
   year: 2022
   url: https://www.science.org/doi/10.1126/sciadv.abm4950
+  pmc: PMC8906746
   pdf: 2022-kwon-sciadv.pdf
   supplement: 2022-kwon-sciadv-supplement.pdf
   coverage:
@@ -178,6 +188,7 @@
   details: "2021 Sep;32(3):228-275"
   year: 2021
   url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8802757/
+  pmc: PMC8802757
 
 - title: "WHotLAMP: A simple, inexpensive, and sensitive molecular test for the detection of SARS-CoV-2 in saliva"
   authors: "Ng D, Pinharanda A, Vogt MC … Bendesky A"
@@ -185,6 +196,7 @@
   details: "2021 Sep 16;16(9):e0257464"
   year: 2021
   url: https://doi.org/10.1371/journal.pone.0257464
+  pmc: PMC8445428
   pdf: 2021-ng-plosone.pdf
 
 - title: "How natural genetic variation shapes behavior"
@@ -209,6 +221,7 @@
   details: "2020 Jan 2;40(1):22-36"
   year: 2020
   url: https://www.jneurosci.org/content/40/1/22.abstract
+  pmc: PMC6939475
   pdf: 2020-kelley-jneurosci.pdf
 
 - title: "The genetic basis of parental care evolution in monogamous mice"
@@ -217,6 +230,7 @@
   details: "2017 Apr 27;544(7651):434-9"
   year: 2017
   url: http://rdcu.be/rsxO
+  pmc: PMC5600873
   pdf: 2017-bendesky-nature.pdf
   supplement: 2017-bendesky-nature-with-extended-data.pdf
   supplement_label: "With extended data"
@@ -238,6 +252,7 @@
   details: "2012;8(12):e1003157"
   year: 2012
   url: http://dx.plos.org/10.1371/journal.pgen.1003157
+  pmc: PMC3527333
   pdf: 2012-bendesky-plosgenet.pdf
 
 - title: "Genetic contributions to behavioural diversity at the gene-environment interface"
@@ -254,6 +269,7 @@
   details: "2011 Apr 21;472(7343):313-8"
   year: 2011
   url: http://dx.doi.org/10.1038/nature09821
+  pmc: PMC3154120
   pdf: 2011-bendesky-nature.pdf
 
 - title: "GFP Reconstitution Across Synaptic Partners (GRASP) defines cell contacts and synapses in living nervous systems"

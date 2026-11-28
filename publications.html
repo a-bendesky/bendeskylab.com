@@ -15,10 +15,11 @@ permalink: /publications/
       <h3 class="pub-title">{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
       <p class="pub-authors">{{ p.authors | replace: "Bendesky A", "<strong>Bendesky A</strong>" }}</p>
       <p class="pub-journal"><em>{{ p.journal }}</em>{% if p.details %}. {{ p.details }}{% endif %}</p>
-      {% if p.pdf or p.url %}
+      {% if p.pdf or p.url or p.pmc %}
       <div class="pub-actions">
         {% if p.pdf %}<a class="btn pdf" href="{{ '/assets/pdfs/' | append: p.pdf | relative_url }}">PDF</a>{% endif %}
         {% if p.url %}<a class="btn" href="{{ p.url }}">Journal</a>{% endif %}
+        {% if p.pmc %}<a class="btn" href="https://pmc.ncbi.nlm.nih.gov/articles/{{ p.pmc }}/">PMC</a>{% endif %}
         {% if p.supplement %}<a class="btn" href="{{ '/assets/pdfs/' | append: p.supplement | relative_url }}">{{ p.supplement_label | default: "Supplement" }}</a>{% endif %}
       </div>
       {% endif %}
