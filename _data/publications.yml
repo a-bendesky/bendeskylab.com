@@ -22,12 +22,6 @@
 # Tip: use simple file names without spaces, e.g. 2024-niepoth-nature.pdf
 # ─────────────────────────────────────────────────────────────────────────────
 
-- title: "Hippocampal representations of partner and novel individuals in monogamous California mice during pair bond formation"
-  authors: "Hernandez-Palacios K, Golam O, Siegelbaum SA, Bendesky A"
-  journal: "bioRxiv"
-  details: "2026 May 9"
-  year: 2026
-  url: https://doi.org/10.64898/2026.05.08.723922
 
 - title: "Evolution: Poison frogs changing colors while island hopping"
   authors: "Bendesky A"
@@ -46,6 +40,38 @@
   pmc: PMC12987707
   pdf: 2026-krupa-genetics.pdf
 
+- title: "Genomic and neurobiological bases of variation in fighting strategies in gamecocks"
+  authors: "Shimmura T, Kurachi T, Matsuda Y, Rafati N, Shimura K, Goto T, Kawakami SI, Maeda R, Yamada Y, Pettersson ME, Nakamura Y, Higashiura Y, Shimura NN, Bendesky A, Tsudzuki M, Andersson L"
+  journal: "Mol Biol Evol"
+  details: "2026 Jan 3;43(1):msag007"
+  year: 2026
+  url: https://doi.org/10.1093/molbev/msag007
+  pmc: PMC12835820
+
+- title: "Behavioral evolution by diverging cell type composition"
+  authors: "Bendesky A"
+  journal: "Curr Opin Genet Dev"
+  details: "2025;95:102397"
+  year: 2025
+  url: https://doi.org/10.1016/j.gde.2025.102397
+  pdf: 2025-bendesky-curropingenetdev.pdf
+
+- title: "Evolution of gene expression across brain regions in behaviourally divergent deer mice"
+  authors: "Kautt AF, Chen J, Lewarch CL, Hu C, Turner K, Lassance JM, Baier F, Bedford NL, Bendesky A, Hoekstra HE"
+  journal: "Mol Ecol"
+  details: "2025 Aug;34(15):e17270"
+  year: 2025
+  url: https://doi.org/10.1111/mec.17270
+  pmc: PMC12288816
+
+- title: "Population genomics elucidates the trajectory of chicken domestication from Asia to Japan"
+  authors: "Matsuda Y, Matsumoto Y, Higashiura Y, Bendesky A, Tsudzuki M, Shimmura T"
+  journal: "Poult Sci"
+  details: "2025 May;104(5):105060"
+  year: 2025
+  url: https://doi.org/10.1016/j.psj.2025.105060
+  pmc: PMC11986506
+
 - title: "Coordination and persistence of aggressive visual communication in Siamese fighting fish"
   authors: "Everett CP, Norovich AL, Burke JE, Whiteway MR, Villamayor PR, Shih PY, Zhu Y, Paninski L, Bendesky A"
   journal: "Cell Reports"
@@ -60,14 +86,6 @@
       url: https://www.science.org/content/article/what-puts-fight-fighting-fish
     - text: "Calli McMurray. Robots marry natural neuroscience, experimental control to probe animal interactions. The Transmitter. Sept 19 2025."
       url: https://www.thetransmitter.org/social-behavior/robots-marry-natural-neuroscience-experimental-control-to-probe-animal-interactions/
-
-- title: "Behavioral evolution by diverging cell type composition"
-  authors: "Bendesky A"
-  journal: "Curr Opin Genet Dev"
-  details: "2025;95:102397"
-  year: 2025
-  url: https://doi.org/10.1016/j.gde.2025.102397
-  pdf: 2025-bendesky-curropingenetdev.pdf
 
 - title: "Evolution of a novel adrenal cell type that promotes parental care"
   authors: "Niepoth N, Merritt JR, Uminski M, Lei E, Esquibies VS, Bando IB, Hernandez K, Gebhardt C, Wacker SA, Lutzu S, Poudel A, Soma KK, Rudolph S, Bendesky A"
@@ -116,6 +134,14 @@
   url: https://www.frontiersin.org/articles/10.3389/fgeed.2023.1167093/full
   pmc: PMC10401044
   pdf: 2023-palmiotti-frontgenomeed.pdf
+
+- title: "Genetic mapping reveals Pou2af2/OCA-T1-dependent tuning of tuft cell differentiation and intestinal type 2 immunity"
+  authors: "Nadjsombati MS, Niepoth N, Webeck LM, Kennedy EA, Jones DL, Billipp TE, Baldridge MT, Bendesky A, von Moltke J"
+  journal: "Sci Immunol"
+  details: "2023 May 12;8(83):eade5019"
+  year: 2023
+  url: https://doi.org/10.1126/sciimmunol.ade5019
+  pmc: PMC10308849
 
 - title: "Post-mating parental behavior trajectories differ across four species of deer mice"
   authors: "Khadraoui M, Merritt JR, Hoekstra HE, Bendesky A"
