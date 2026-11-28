@@ -19,7 +19,7 @@ permalink: /publications/
       <div class="pub-actions">
         {% if p.pdf %}<a class="btn pdf" href="{{ '/assets/pdfs/' | append: p.pdf | relative_url }}">PDF</a>{% endif %}
         {% if p.url %}<a class="btn" href="{{ p.url }}">Journal</a>{% endif %}
-        {% if p.supplement %}<a class="btn" href="{{ '/assets/pdfs/' | append: p.supplement | relative_url }}">Supplement</a>{% endif %}
+        {% if p.supplement %}<a class="btn" href="{{ '/assets/pdfs/' | append: p.supplement | relative_url }}">{{ p.supplement_label | default: "Supplement" }}</a>{% endif %}
       </div>
       {% endif %}
       {% if p.coverage %}

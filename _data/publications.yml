@@ -10,6 +10,8 @@
 #   year: 2026
 #   url: https://doi.org/10.xxxx/xxxxx         # link to the journal page
 #   pdf: 2026-lastname-journal.pdf             # optional: file in assets/pdfs/
+#   supplement: 2026-lastname-journal-supplement.pdf   # optional 2nd button
+#   supplement_label: "Extended data"          # optional: button text (default "Supplement")
 #   coverage:                                  # optional: news / commentary
 #     - text: "Author. Headline. Outlet. Date."
 #       url: https://...
@@ -32,6 +34,7 @@
   details: "2026 Mar 23"
   year: 2026
   url: https://doi.org/10.1016/j.cub.2026.01.050
+  pdf: 2026-bendesky-currbiol.pdf
 
 - title: "Retinoic acid production via the ray-finned fish gene bco1l is essential for juvenile development"
   authors: "Krupa SL, Villamayor PR, Bandara S, Zhang Y, Palmiotti A, von Lintig J, Bendesky A"
@@ -39,6 +42,7 @@
   details: "2026 Feb 26"
   year: 2026
   url: https://doi.org/10.1093/genetics/iyag049
+  pdf: 2026-krupa-genetics.pdf
 
 - title: "Coordination and persistence of aggressive visual communication in Siamese fighting fish"
   authors: "Everett CP, Norovich AL, Burke JE, Whiteway MR, Villamayor PR, Shih PY, Zhu Y, Paninski L, Bendesky A"
@@ -46,11 +50,21 @@
   details: "2025 Jan 28;44(1):115208"
   year: 2025
   url: https://www.cell.com/cell-reports/fulltext/S2211-1247(24)01559-6
+  pdf: 2025-everett-cellreports.pdf
+  supplement: 2025-everett-cellreports-supplement.pdf
   coverage:
     - text: "Grosskin L. What puts the fight in fighting fish? Science. Oct 15 2024."
       url: https://www.science.org/content/article/what-puts-fight-fighting-fish
     - text: "Calli McMurray. Robots marry natural neuroscience, experimental control to probe animal interactions. The Transmitter. Sept 19 2025."
       url: https://www.thetransmitter.org/social-behavior/robots-marry-natural-neuroscience-experimental-control-to-probe-animal-interactions/
+
+- title: "Behavioral evolution by diverging cell type composition"
+  authors: "Bendesky A"
+  journal: "Curr Opin Genet Dev"
+  details: "2025;95:102397"
+  year: 2025
+  url: https://doi.org/10.1016/j.gde.2025.102397
+  pdf: 2025-bendesky-curropingenetdev.pdf
 
 - title: "Evolution of a novel adrenal cell type that promotes parental care"
   authors: "Niepoth N, Merritt JR, Uminski M, Lei E, Esquibies VS, Bando IB, Hernandez K, Gebhardt C, Wacker SA, Lutzu S, Poudel A, Soma KK, Rudolph S, Bendesky A"
@@ -58,6 +72,7 @@
   details: "2024 May 30"
   year: 2024
   url: https://doi.org/10.1038/s41586-024-07423-y
+  pdf: 2024-niepoth-nature.pdf
   coverage:
     - text: "News and Views: Tollkuhn J. Parental-care puzzle in mice solved by thinking outside the brain. Nature. 2024;629:1006-1008."
       url: https://www.nature.com/articles/d41586-024-01356-2
@@ -76,6 +91,7 @@
   details: "2023 Nov 22"
   year: 2023
   url: https://academic.oup.com/g3journal/advance-article/doi/10.1093/g3journal/jkad267/7441603
+  pdf: 2023-bendesky-g3.pdf
   coverage:
     - text: "Miriam Bergeret. Scientists pinpoint the fight in fighting chickens. Genes to Genomes. April 4, 2024."
       url: https://genestogenomes.org/scientists-pinpoint-the-fight-in-fighting-chickens/
@@ -93,6 +109,7 @@
   details: "2023 Jul 21;5:1167093"
   year: 2023
   url: https://www.frontiersin.org/articles/10.3389/fgeed.2023.1167093/full
+  pdf: 2023-palmiotti-frontgenomeed.pdf
 
 - title: "Post-mating parental behavior trajectories differ across four species of deer mice"
   authors: "Khadraoui M, Merritt JR, Hoekstra HE, Bendesky A"
@@ -100,6 +117,7 @@
   details: "2022 Oct 17;17(10)"
   year: 2022
   url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0276052
+  pdf: 2022-khadraoui-plosone.pdf
 
 - title: "Sexual Dimorphism in Brain and Behavior"
   authors: "Bendesky A"
@@ -114,6 +132,7 @@
   details: "2022 Jun 29"
   year: 2022
   url: https://doi.org/10.1111/1755-0998.13680
+  pdf: 2022-runge-molecolresour.pdf
 
 - title: "Care and use of Siamese fighting fish (Betta splendens) for research"
   authors: "Lichak MR, Barber JR, Kwon YM, Francis KX, Bendesky A"
@@ -121,6 +140,7 @@
   details: "2022 Jun 14;72(3):169-180"
   year: 2022
   url: https://doi.org/10.30802/AALAS-CM-22-000051
+  pdf: 2022-lichak-compmed.pdf
 
 - title: "Genomic consequences of domestication of the Siamese fighting fish"
   authors: "Kwon YM, Vranken N, Hoge C, Lichak MR, Norovich AL, Francis KX, Camacho-Garcia J, Bista I, Wood J, McCarthy S, Chow W, Tan HH, Howe K, Bandara S, von Lintig J, Rüber L, Durbin R, Svardal H, Bendesky A"
@@ -128,6 +148,8 @@
   details: "2022 Mar 11;8(10):abm4950"
   year: 2022
   url: https://www.science.org/doi/10.1126/sciadv.abm4950
+  pdf: 2022-kwon-sciadv.pdf
+  supplement: 2022-kwon-sciadv-supplement.pdf
   coverage:
     - text: "Annie Roth. The 1,000-Year Secret That Made Betta Fish Beautiful. New York Times. May 14, 2021."
       url: https://www.nytimes.com/2021/05/14/science/betta-fish-breeds.html
@@ -163,6 +185,7 @@
   details: "2021 Sep 16;16(9):e0257464"
   year: 2021
   url: https://doi.org/10.1371/journal.pone.0257464
+  pdf: 2021-ng-plosone.pdf
 
 - title: "How natural genetic variation shapes behavior"
   authors: "Niepoth N, Bendesky A"
@@ -170,6 +193,15 @@
   details: "2020 Apr 13"
   year: 2020
   url: https://www.annualreviews.org/doi/full/10.1146/annurev-genom-111219-080427
+  pdf: 2020-niepoth-annurev.pdf
+
+- title: "Deep Graph Pose: a semi-supervised deep graphical model for improved animal pose tracking"
+  authors: "Wu A, Buchanan EK, Whiteway MR, Schartner M, Meijer G, Noel JP, Rodriguez E, Everett C, Norovich A, Schaffer E, Mishra N, Salzman CD, Angelaki D, Bendesky A, The International Brain Laboratory, Cunningham J, Paninski L"
+  journal: "Advances in Neural Information Processing Systems (NeurIPS)"
+  details: "2020;33"
+  year: 2020
+  url: https://doi.org/10.1101/2020.08.20.259705
+  pdf: 2020-wu-deepgraphpose.pdf
 
 - title: "Generation, coordination, and evolution of neural circuits for vocal communication"
   authors: "Kelley DB, Ballagh IH, Barkan CL, Bendesky A, Elliott TM, Evans BJ, Hall IC, Kwon YM, Kwong-Brown U, Leininger EC, Perez EC, Rhodes HJ, Villain A, Yamaguchi A, Zornik E"
@@ -177,6 +209,7 @@
   details: "2020 Jan 2;40(1):22-36"
   year: 2020
   url: https://www.jneurosci.org/content/40/1/22.abstract
+  pdf: 2020-kelley-jneurosci.pdf
 
 - title: "The genetic basis of parental care evolution in monogamous mice"
   authors: "Bendesky A, Kwon YM, Lassance J, Lewarch CL, Yao S, Peterson BK, He MX, Dulac C, Hoekstra HE"
@@ -184,6 +217,9 @@
   details: "2017 Apr 27;544(7651):434-9"
   year: 2017
   url: http://rdcu.be/rsxO
+  pdf: 2017-bendesky-nature.pdf
+  supplement: 2017-bendesky-nature-with-extended-data.pdf
+  supplement_label: "With extended data"
   coverage:
     - text: "News and Views: Phelps SM. Animal behaviour: How to build a better dad. Nature. 2017;544:418–419."
       url: http://rdcu.be/rsIr
@@ -202,6 +238,7 @@
   details: "2012;8(12):e1003157"
   year: 2012
   url: http://dx.plos.org/10.1371/journal.pgen.1003157
+  pdf: 2012-bendesky-plosgenet.pdf
 
 - title: "Genetic contributions to behavioural diversity at the gene-environment interface"
   authors: "Bendesky A, Bargmann CI"
@@ -209,6 +246,7 @@
   details: "2011 Nov 8;12(12):809-20"
   year: 2011
   url: http://dx.doi.org/10.1038/nrg3065
+  pdf: 2011-bendesky-natrevgenet.pdf
 
 - title: "Catecholamine receptor polymorphisms affect decision-making in C. elegans"
   authors: "Bendesky A, Tsunozaki M, Rockman MV, Kruglyak L, Bargmann CI"
@@ -216,6 +254,7 @@
   details: "2011 Apr 21;472(7343):313-8"
   year: 2011
   url: http://dx.doi.org/10.1038/nature09821
+  pdf: 2011-bendesky-nature.pdf
 
 - title: "GFP Reconstitution Across Synaptic Partners (GRASP) defines cell contacts and synapses in living nervous systems"
   authors: "Feinberg EH, Vanhoven MK, Bendesky A, Wang G, Fetter RD, Shen K, Bargmann CI"
