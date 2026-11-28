@@ -107,8 +107,10 @@ entry. "Bendesky A" is bolded automatically.
 3. **Turn on Pages.** Repository → **Settings → Pages** → *Source: Deploy from a
    branch* → Branch `main`, folder `/ (root)` → Save. The `CNAME` file already
    tells GitHub the custom domain is `bendeskylab.com`.
-4. **Move the domain.** At your domain registrar (where bendeskylab.com's DNS is
-   managed — possibly through Carrd), replace the current records with:
+4. **Move the domain.** bendeskylab.com's DNS is on Google Domains nameservers
+   (now managed by Squarespace Domains — log in at domains.squarespace.com).
+   In its DNS settings, remove the existing A/CNAME records that point to Carrd
+   and add:
 
    | Type | Host | Value |
    |---|---|---|
@@ -122,9 +124,9 @@ entry. "Bendesky A" is bolded automatically.
    hours), then tick **Enforce HTTPS**.
 6. Once the new site is live at bendeskylab.com, cancel the Carrd site.
 
-**Email:** if `andres@bendeskylab.com` is hosted somewhere, keep that provider's
-**MX** (and any TXT/SPF) records when you change DNS — only replace the A/CNAME
-records above.
+**Email:** `andres@bendeskylab.com` is routed through **Mailgun** (MX records
+`mxa.mailgun.org` / `mxb.mailgun.org`). **Do not delete the MX or TXT records**
+when you change DNS — only replace the A/CNAME records above, or email will stop.
 
 ---
 
