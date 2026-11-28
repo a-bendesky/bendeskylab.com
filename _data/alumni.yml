@@ -1,0 +1,60 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# LAB ALUMNI — one entry per person, newest at the top.
+#   name:  the person's name
+#   then:  their role in the lab and where they went next
+# ─────────────────────────────────────────────────────────────────────────────
+
+- name: Fin Sterner
+  then: Research Assistant
+- name: Zach Mayer
+  then: Master student (E3B program), then research assistant at UC Boulder
+- name: Christine Adjangba
+  then: Research Assistant
+- name: Paula Villamayor
+  then: Postdoc, then postdoc at Universidad de Santiago de Compostela
+- name: Sam Szalkowski
+  then: Research Assistant, then Med Student at University of Wisconsin
+- name: Chris Gebhardt
+  then: Postdoc, then Scientist at Meta's Reality Labs
+- name: Kimberly Hernandez
+  then: PhD Student, then postdoc in Christos Lisgaras' lab at NYU
+- name: Ina Bando
+  then: Undergrad, then PhD Student at Harvard
+- name: Peter Gorman
+  then: Undergrad, then PhD Student in Andrew Peters' lab at Oxford
+- name: Josephine Doucette
+  then: Undergrad
+- name: Sophie Lockwood
+  then: Research Assistant, then PhD student at Princeton
+- name: Emily Lei
+  then: Undergrad
+- name: Joseph Brew
+  then: Undergrad, then Masters student at Cambridge University
+- name: Riya Rampali
+  then: Postbac student, then masters student in E3B
+- name: Yuyang Zhu
+  then: Master student
+- name: Hiroki Tomida
+  then: Master student (E3B program), then Junior Consultant at Roland Berger Consulting, Tokyo
+- name: Michelle Uminski
+  then: Master student, then a Research Scientist at Regeneron
+- name: Yuqi Miao
+  then: Master student
+- name: Wenxuan Dan
+  then: Master student, then a Data Mining Engineer at 51job
+- name: Claire Everett
+  then: PhD student, then Data Scientist at TikTok
+- name: Natalie Niepoth
+  then: First PhD student to graduate from the lab, then a Senior Scientist at Regeneron
+- name: Amy Norovich
+  then: Postdoc, then Scientist at the Simons Foundation Autism Research Initiative
+- name: Jan-Niklas Runge
+  then: Postdoc, then Bioinformatician in the Molecular Pathology Unit at the University Hospital Zurich
+- name: Alec Palmiotti
+  then: Research Assistant, then PhD Student at Northwestern University
+- name: Kerel Francis
+  then: Lab Manager and Research Assistant, then Lab Manager of the Casanova lab at Rockefeller University
+- name: Young Mi Kwon
+  then: Research Assistant, then research assistant in Darcy Kelley's lab
+- name: Madison Lichak
+  then: Undergrad & Research Assistant, then Graduate Student in the Campbell-Staton Lab at Princeton

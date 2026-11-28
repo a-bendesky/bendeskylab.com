@@ -1,0 +1,95 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# CURRENT LAB MEMBERS — shown on the People page in the order listed here.
+#
+# To ADD someone: copy a block (from "- name:" down to the next blank line),
+# paste it where you want them, and change the fields.
+#   photo:   put a square-ish photo in  assets/img/people/  and write its file name
+#   bio:     one or two sentences. You can use [link text](https://...) for links.
+#   email, bluesky, website: optional — delete the line if not needed.
+#
+# To MOVE someone to alumni: delete their block here and add a line in alumni.yml.
+# ─────────────────────────────────────────────────────────────────────────────
+
+- name: Andrés Bendesky
+  role: Principal Investigator
+  photo: andres-bendesky.png
+  email: andres@bendeskylab.com
+  bluesky: https://bsky.app/profile/bendeskylab.com
+  bio: >-
+    Andrés got his MD from UNAM, Mexico, his PhD from Rockefeller University, and
+    was a Helen Hay Whitney Fellow at Harvard. He is interested in neuroscience and
+    evolution. He is an investigator in the
+    [Zuckerman Mind Brain Behavior Institute](https://zuckermaninstitute.columbia.edu/)
+    and Associate Professor of
+    [Ecology, Evolution and Environmental Biology](https://e3b.columbia.edu/).
+
+- name: Alina Irvine
+  role: Research Assistant and Lab Manager
+  photo: alina-irvine.jpg
+  email: ai2591@columbia.edu
+  bio: Alina majored in Neuroscience at Swarthmore and wants to be a physician.
+
+- name: Camille Brown
+  role: E3B PhD Student
+  photo: camille-brown.jpg
+  email: camille.brown@columbia.edu
+  bio: >-
+    Camille majored in Biology and Radiation Physics at UT Austin and is interested
+    in the evolution of behavior.
+
+- name: Joshua Greene
+  role: Postdoc
+  photo: joshua-greene.jpg
+  email: joshua.greene@nyspi.columbia.edu
+  bio: >-
+    Josh received his MD from Cornell and PhD from Rockefeller in the Bargmann lab.
+    He is studying the evolution and neuro of the sympathetic nervous system.
+
+- name: Kip Lacy
+  role: Postdoc
+  photo: kip-lacy.jpg
+  email: kdl2134@columbia.edu
+  bluesky: https://bsky.app/profile/mendelslols.bsky.social
+  bio: >-
+    Kip received his PhD from Rockefeller working in the lab of Daniel Kronauer.
+    He is studying the evolution of genomic imprinting.
+
+- name: Yuta Mabuchi
+  role: Postdoc
+  photo: yuta-mabuchi.jpg
+  email: ym3032@columbia.edu
+  bio: >-
+    Yuta received his PhD from Cornell University. He is interested in studying the
+    molecular and neuronal basis of parental behavior in Peromyscus.
+
+- name: Jennifer Merritt
+  role: Postdoc
+  photo: jennifer-merritt.jpg
+  email: jm5212@columbia.edu
+  bluesky: https://bsky.app/profile/jennymerritt.bsky.social
+  bio: >-
+    Jenny received her PhD from Emory University. She is studying the evolution of
+    hormonal systems of Peromyscus.
+
+- name: Pei-Yin Shih
+  role: Postdoc
+  photo: pei-yin-shih.jpg
+  email: ps3121@columbia.edu
+  bio: >-
+    Pei received her PhD from Caltech working in the lab of Paul Sternberg. She is
+    studying the genetic basis of aggression in Betta splendens.
+
+- name: Wyatt Toure
+  role: PhD Student (E3B program)
+  photo: wyatt-toure.jpg
+  email: mt3215@columbia.edu
+  bio: >-
+    Wyatt received his B.Sc. from Concordia University and his M.Sc. from McGill
+    University. He is trying to solve Darwin's mystery of mysteries.
+
+- name: Julio Bendesky
+  role: Lab Mascot
+  photo: julio-bendesky.jpg
+  bio: >-
+    Julio is a dachshund and really good at detecting and retrieving food (that
+    belongs to others).

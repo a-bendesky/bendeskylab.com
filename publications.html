@@ -1,0 +1,36 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+---
+<div class="wrap narrow page">
+  <h1 class="page-title">Publications</h1>
+  <p class="page-intro">PDFs are provided for personal and educational use.</p>
+
+  {% assign by_year = site.data.publications | group_by: "year" %}
+  {% for group in by_year %}
+    <h2 class="year-heading">{{ group.name }}</h2>
+    {% for p in group.items %}
+    <article class="pub">
+      <h3 class="pub-title">{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
+      <p class="pub-authors">{{ p.authors | replace: "Bendesky A", "<strong>Bendesky A</strong>" }}</p>
+      <p class="pub-journal"><em>{{ p.journal }}</em>{% if p.details %}. {{ p.details }}{% endif %}</p>
+      {% if p.pdf or p.url %}
+      <div class="pub-actions">
+        {% if p.pdf %}<a class="btn pdf" href="{{ '/assets/pdfs/' | append: p.pdf | relative_url }}">PDF</a>{% endif %}
+        {% if p.url %}<a class="btn" href="{{ p.url }}">Journal</a>{% endif %}
+        {% if p.supplement %}<a class="btn" href="{{ '/assets/pdfs/' | append: p.supplement | relative_url }}">Supplement</a>{% endif %}
+      </div>
+      {% endif %}
+      {% if p.coverage %}
+      <details class="coverage">
+        <summary>Commentary &amp; media coverage ({{ p.coverage | size }})</summary>
+        <ul>
+          {% for c in p.coverage %}<li><a href="{{ c.url }}">{{ c.text }}</a></li>{% endfor %}
+        </ul>
+      </details>
+      {% endif %}
+    </article>
+    {% endfor %}
+  {% endfor %}
+</div>

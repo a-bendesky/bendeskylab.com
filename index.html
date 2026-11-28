@@ -1,0 +1,38 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="wrap">
+    <img src="{{ '/assets/img/site/logo.png' | relative_url }}" alt="The Bendesky Lab logo">
+    <h1>The Bendesky Lab</h1>
+    <p>{{ site.tagline }}</p>
+  </div>
+</section>
+
+<div class="wrap home-grid">
+  <section>
+    <h2 class="section-title">What we do</h2>
+    <p class="lead">
+      Our lab aims to understand how and why animals behave the way they do, with a
+      special emphasis on social behaviors and other behaviors critical for survival.
+      We combine evolutionary, quantitative and molecular genetics with biochemistry,
+      endocrinology, developmental biology and neuroscience, focusing primarily on
+      <em>Peromyscus</em> mice and Siamese fighting fish (<em>Betta splendens</em>).
+    </p>
+    <p><a class="more" href="{{ '/research/' | relative_url }}">More about our research →</a></p>
+    <img class="lab-photo" src="{{ '/assets/img/site/lab-photo.jpg' | relative_url }}" alt="The Bendesky Lab">
+  </section>
+
+  <section>
+    <h2 class="section-title">Latest news</h2>
+    <ul class="news-list news-compact">
+      {% for item in site.data.news limit:6 %}
+      <li>
+        <span class="when">{{ item.date }} {{ item.year }}</span>
+        <span class="what">{{ item.text | markdownify }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+    <p><a class="more" href="{{ '/news/' | relative_url }}">All news →</a></p>
+  </section>
+</div>

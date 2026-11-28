@@ -1,0 +1,17 @@
+# Site settings — you rarely need to change these.
+title: The Bendesky Lab
+tagline: Zuckerman Mind Brain Behavior Institute · E3B · Columbia University
+description: >-
+  The Bendesky Lab at Columbia University — Zuckerman Mind Brain Behavior
+  Institute and Department of Ecology, Evolution and Environmental Biology.
+url: "https://bendeskylab.com"
+baseurl: ""
+bluesky: https://bsky.app/profile/bendeskylab.com
+email: andres@bendeskylab.com
+
+markdown: kramdown
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

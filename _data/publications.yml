@@ -1,0 +1,225 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# PUBLICATIONS — newest at the top. The page groups them by "year" automatically.
+#
+# To ADD a paper, copy this template to the top of the list and fill it in:
+#
+# - title: "Title of the paper"
+#   authors: "Last F, Last F, Bendesky A"
+#   journal: "Journal Name"
+#   details: "2026 Jan 1;12(3):456-789"      # optional: volume, pages, date
+#   year: 2026
+#   url: https://doi.org/10.xxxx/xxxxx         # link to the journal page
+#   pdf: 2026-lastname-journal.pdf             # optional: file in assets/pdfs/
+#   coverage:                                  # optional: news / commentary
+#     - text: "Author. Headline. Outlet. Date."
+#       url: https://...
+#
+# PDFs: drop the PDF file into the  assets/pdfs/  folder and put its exact file
+# name in the "pdf:" line. A "PDF" button then appears next to the paper.
+# Tip: use simple file names without spaces, e.g. 2024-niepoth-nature.pdf
+# ─────────────────────────────────────────────────────────────────────────────
+
+- title: "Hippocampal representations of partner and novel individuals in monogamous California mice during pair bond formation"
+  authors: "Hernandez-Palacios K, Golam O, Siegelbaum SA, Bendesky A"
+  journal: "bioRxiv"
+  details: "2026 May 9"
+  year: 2026
+  url: https://doi.org/10.64898/2026.05.08.723922
+
+- title: "Evolution: Poison frogs changing colors while island hopping"
+  authors: "Bendesky A"
+  journal: "Current Biology"
+  details: "2026 Mar 23"
+  year: 2026
+  url: https://doi.org/10.1016/j.cub.2026.01.050
+
+- title: "Retinoic acid production via the ray-finned fish gene bco1l is essential for juvenile development"
+  authors: "Krupa SL, Villamayor PR, Bandara S, Zhang Y, Palmiotti A, von Lintig J, Bendesky A"
+  journal: "Genetics"
+  details: "2026 Feb 26"
+  year: 2026
+  url: https://doi.org/10.1093/genetics/iyag049
+
+- title: "Coordination and persistence of aggressive visual communication in Siamese fighting fish"
+  authors: "Everett CP, Norovich AL, Burke JE, Whiteway MR, Villamayor PR, Shih PY, Zhu Y, Paninski L, Bendesky A"
+  journal: "Cell Reports"
+  details: "2025 Jan 28;44(1):115208"
+  year: 2025
+  url: https://www.cell.com/cell-reports/fulltext/S2211-1247(24)01559-6
+  coverage:
+    - text: "Grosskin L. What puts the fight in fighting fish? Science. Oct 15 2024."
+      url: https://www.science.org/content/article/what-puts-fight-fighting-fish
+    - text: "Calli McMurray. Robots marry natural neuroscience, experimental control to probe animal interactions. The Transmitter. Sept 19 2025."
+      url: https://www.thetransmitter.org/social-behavior/robots-marry-natural-neuroscience-experimental-control-to-probe-animal-interactions/
+
+- title: "Evolution of a novel adrenal cell type that promotes parental care"
+  authors: "Niepoth N, Merritt JR, Uminski M, Lei E, Esquibies VS, Bando IB, Hernandez K, Gebhardt C, Wacker SA, Lutzu S, Poudel A, Soma KK, Rudolph S, Bendesky A"
+  journal: "Nature"
+  details: "2024 May 30"
+  year: 2024
+  url: https://doi.org/10.1038/s41586-024-07423-y
+  coverage:
+    - text: "News and Views: Tollkuhn J. Parental-care puzzle in mice solved by thinking outside the brain. Nature. 2024;629:1006-1008."
+      url: https://www.nature.com/articles/d41586-024-01356-2
+    - text: "Elana Spivack. What Makes Some Mice Such Good Parents? This Newly Discovered Cell, Maybe. Inverse. May 15, 2024."
+      url: https://www.inverse.com/health/monogamous-mice-newly-discovered-cell
+    - text: "Judith de Jorge. Hallan un nuevo tipo de célula que promueve el cuidado parental. Diario ABC. May 17 2024."
+      url: https://www.abc.es/ciencia/monogamia-depende-hormona-poco-conocida-20240513162049-nt.html
+    - text: "Mark Johnson. Some mice have a cheating heart. It's a hormonal thing, scientists find. The Washington Post. May 16 2024."
+      url: https://www.washingtonpost.com/science/2024/05/16/mice-monogamy-hormones/
+    - text: "In Search of the 'Good Dad' Hormone. Columbia Magazine. Fall 2024."
+      url: https://magazine.columbia.edu/article/search-good-dad-hormone
+
+- title: "The main genetic locus associated with the evolution of gamecocks is centered on ISPD"
+  authors: "Bendesky A, Brew J, Francis KX, Corbetto EFT, González Ariza A, Nogales Baena S, Shimmura T"
+  journal: "G3 (Bethesda)"
+  details: "2023 Nov 22"
+  year: 2023
+  url: https://academic.oup.com/g3journal/advance-article/doi/10.1093/g3journal/jkad267/7441603
+  coverage:
+    - text: "Miriam Bergeret. Scientists pinpoint the fight in fighting chickens. Genes to Genomes. April 4, 2024."
+      url: https://genestogenomes.org/scientists-pinpoint-the-fight-in-fighting-chickens/
+
+- title: "The Evolution of Neurons"
+  authors: "Bendesky A"
+  journal: "Kandel Quarterly"
+  details: "Aug 8 2023. McGraw Hill. AccessNeurology"
+  year: 2023
+  url: https://neurology.mhmedical.com/updatesContent.aspx?gbosid=642022
+
+- title: "Genetic manipulation of betta fish"
+  authors: "Palmiotti A, Lichak MR, Shih PY, Kwon YM, Bendesky A"
+  journal: "Front Genome Ed"
+  details: "2023 Jul 21;5:1167093"
+  year: 2023
+  url: https://www.frontiersin.org/articles/10.3389/fgeed.2023.1167093/full
+
+- title: "Post-mating parental behavior trajectories differ across four species of deer mice"
+  authors: "Khadraoui M, Merritt JR, Hoekstra HE, Bendesky A"
+  journal: "PLoS ONE"
+  details: "2022 Oct 17;17(10)"
+  year: 2022
+  url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0276052
+
+- title: "Sexual Dimorphism in Brain and Behavior"
+  authors: "Bendesky A"
+  journal: "Kandel Quarterly"
+  details: "Aug 9 2022. McGraw Hill. AccessNeurology"
+  year: 2022
+  url: https://neurology.mhmedical.com/updatesContent.aspx?gbosid=595703
+
+- title: "Parent-offspring inference in inbred populations"
+  authors: "Runge JN, König B, Lindholm AK, Bendesky A"
+  journal: "Mol Ecol Resour"
+  details: "2022 Jun 29"
+  year: 2022
+  url: https://doi.org/10.1111/1755-0998.13680
+
+- title: "Care and use of Siamese fighting fish (Betta splendens) for research"
+  authors: "Lichak MR, Barber JR, Kwon YM, Francis KX, Bendesky A"
+  journal: "Comp Med"
+  details: "2022 Jun 14;72(3):169-180"
+  year: 2022
+  url: https://doi.org/10.30802/AALAS-CM-22-000051
+
+- title: "Genomic consequences of domestication of the Siamese fighting fish"
+  authors: "Kwon YM, Vranken N, Hoge C, Lichak MR, Norovich AL, Francis KX, Camacho-Garcia J, Bista I, Wood J, McCarthy S, Chow W, Tan HH, Howe K, Bandara S, von Lintig J, Rüber L, Durbin R, Svardal H, Bendesky A"
+  journal: "Sci Adv"
+  details: "2022 Mar 11;8(10):abm4950"
+  year: 2022
+  url: https://www.science.org/doi/10.1126/sciadv.abm4950
+  coverage:
+    - text: "Annie Roth. The 1,000-Year Secret That Made Betta Fish Beautiful. New York Times. May 14, 2021."
+      url: https://www.nytimes.com/2021/05/14/science/betta-fish-breeds.html
+    - text: "Sarah Zhang. The Surprise Hiding in the DNA of Pet Fish. The Atlantic. May 14, 2021."
+      url: https://www.theatlantic.com/science/archive/2021/05/betta-fish-sex-determination/618889/
+    - text: "Christie Wilcox. My Daughter's First Pet—the Next Big Model Organism? The Scientist. Jul 15, 2021."
+      url: https://www.the-scientist.com/news-opinion/my-daughter-s-first-pet-the-next-big-model-organism-68977
+
+- title: "How the mind affects the body"
+  authors: "Bendesky A"
+  journal: "Kandel Quarterly"
+  details: "Jul 8 2021. McGraw Hill. AccessNeurology"
+  year: 2021
+  url: https://neurology.mhmedical.com/updatesContent.aspx?gbosid=568312&sectionid=257341716
+
+- title: "The neurobiology and evolution of niche preferences"
+  authors: "Bendesky A"
+  journal: "Kandel Quarterly"
+  details: "Oct 13 2021. McGraw Hill. AccessNeurology"
+  year: 2021
+  url: https://neurology.mhmedical.com/updatesContent.aspx?gbosid=571111&sectionid=260456043
+
+- title: "Loop-mediated isothermal amplification detection of SARS-CoV-2 and myriad other applications"
+  authors: "Moore KJM, Cahill J, … Bendesky A, … Mason CE, The gLAMP Consortium"
+  journal: "J Biomol Tech"
+  details: "2021 Sep;32(3):228-275"
+  year: 2021
+  url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8802757/
+
+- title: "WHotLAMP: A simple, inexpensive, and sensitive molecular test for the detection of SARS-CoV-2 in saliva"
+  authors: "Ng D, Pinharanda A, Vogt MC … Bendesky A"
+  journal: "PLoS ONE"
+  details: "2021 Sep 16;16(9):e0257464"
+  year: 2021
+  url: https://doi.org/10.1371/journal.pone.0257464
+
+- title: "How natural genetic variation shapes behavior"
+  authors: "Niepoth N, Bendesky A"
+  journal: "Annu Rev Genomics Hum Genet"
+  details: "2020 Apr 13"
+  year: 2020
+  url: https://www.annualreviews.org/doi/full/10.1146/annurev-genom-111219-080427
+
+- title: "Generation, coordination, and evolution of neural circuits for vocal communication"
+  authors: "Kelley DB, Ballagh IH, Barkan CL, Bendesky A, Elliott TM, Evans BJ, Hall IC, Kwon YM, Kwong-Brown U, Leininger EC, Perez EC, Rhodes HJ, Villain A, Yamaguchi A, Zornik E"
+  journal: "J Neurosci"
+  details: "2020 Jan 2;40(1):22-36"
+  year: 2020
+  url: https://www.jneurosci.org/content/40/1/22.abstract
+
+- title: "The genetic basis of parental care evolution in monogamous mice"
+  authors: "Bendesky A, Kwon YM, Lassance J, Lewarch CL, Yao S, Peterson BK, He MX, Dulac C, Hoekstra HE"
+  journal: "Nature"
+  details: "2017 Apr 27;544(7651):434-9"
+  year: 2017
+  url: http://rdcu.be/rsxO
+  coverage:
+    - text: "News and Views: Phelps SM. Animal behaviour: How to build a better dad. Nature. 2017;544:418–419."
+      url: http://rdcu.be/rsIr
+    - text: "Snyder-Mackler N, Tung J. Vasopressin and the Neurogenetics of Parental Care. Neuron. 2017;95:9-11."
+      url: https://doi.org/10.1016/j.neuron.2017.06.027
+    - text: "Hager R. The Genes That Make a Good Parent. Trends in Genetics. 2017;33:492-494."
+      url: http://dx.doi.org/10.1016/j.tig.2017.06.001
+    - text: "Carl Zimmer. Why Are Some Mice (and People) Monogamous? A Study Points to Genes. New York Times. April 19, 2017."
+      url: https://www.nytimes.com/2017/04/19/science/parenting-genes-study.html
+    - text: "Andrea Marks. The Mouse Parent Trap. Scientific American. July 2017."
+      url: https://www.scientificamerican.com/article/why-some-mice-seem-to-make-bad-parents/
+
+- title: "Long-range regulatory polymorphisms affecting a GABA receptor constitute a quantitative trait locus (QTL) for social behavior in Caenorhabditis elegans"
+  authors: "Bendesky A, Pitts J, Rockman MV, Chen WC, Tan MW, Kruglyak L, Bargmann CI"
+  journal: "PLoS Genet"
+  details: "2012;8(12):e1003157"
+  year: 2012
+  url: http://dx.plos.org/10.1371/journal.pgen.1003157
+
+- title: "Genetic contributions to behavioural diversity at the gene-environment interface"
+  authors: "Bendesky A, Bargmann CI"
+  journal: "Nat Rev Genet"
+  details: "2011 Nov 8;12(12):809-20"
+  year: 2011
+  url: http://dx.doi.org/10.1038/nrg3065
+
+- title: "Catecholamine receptor polymorphisms affect decision-making in C. elegans"
+  authors: "Bendesky A, Tsunozaki M, Rockman MV, Kruglyak L, Bargmann CI"
+  journal: "Nature"
+  details: "2011 Apr 21;472(7343):313-8"
+  year: 2011
+  url: http://dx.doi.org/10.1038/nature09821
+
+- title: "GFP Reconstitution Across Synaptic Partners (GRASP) defines cell contacts and synapses in living nervous systems"
+  authors: "Feinberg EH, Vanhoven MK, Bendesky A, Wang G, Fetter RD, Shen K, Bargmann CI"
+  journal: "Neuron"
+  details: "2008 Feb 7;57(3):353-63"
+  year: 2008
+  url: http://www.sciencedirect.com/science/article/pii/S0896627307010203

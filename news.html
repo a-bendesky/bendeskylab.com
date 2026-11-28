@@ -1,0 +1,20 @@
+---
+layout: default
+title: News
+permalink: /news/
+---
+<div class="wrap narrow page">
+  <h1 class="page-title">News</h1>
+  {% assign by_year = site.data.news | group_by: "year" %}
+  {% for group in by_year %}
+    <h2 class="year-heading">{{ group.name }}</h2>
+    <ul class="news-list">
+      {% for item in group.items %}
+      <li>
+        <span class="when">{{ item.date }}</span>
+        <span class="what">{{ item.text | markdownify }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  {% endfor %}
+</div>

@@ -1,0 +1,224 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# NEWS — newest at the top. The News page groups items by "year" automatically,
+# and the home page shows the 6 most recent.
+#
+# To ADD news, copy this to the top of the list:
+#
+# - year: 2026
+#   date: "June 3"            # anything you like: "June", "June 3", "Fall"…
+#   text: "Something happened! Links look like [this](https://example.com)."
+#
+# Tip: keep the quotes around "text" and "date". If your text itself contains a
+# double quote ("), use single quotes ('…') around the whole text instead.
+# ─────────────────────────────────────────────────────────────────────────────
+
+- year: 2026
+  date: "May"
+  text: "Lochlan receives two of the most important awards for undergrads in biological sciences, the Bridges-Sturtevant Award, and the Dobzhansky Award for his work in the lab!"
+- year: 2026
+  date: "May"
+  text: "Another award for Wyatt! This time the [Ecological, Evolutionary, and Conservation Genomics Research Award](https://www.theaga.org/#:~:text=David%20Tian-,Wyatt%20Tour%C3%A9,-April%20Wallace) from the American Genetic Association."
+- year: 2026
+  date: "April"
+  text: "Wyatt receives the [Verne Chapman Young Scientist Award](https://www.imgs.org/trainee-awards#:~:text=Department%20of%20Zoology.-,M.%20Wyatt%20Tour%C3%A9%20of,-Dr.%20Andr%C3%A9s%20Bendesky%E2%80%99s) from the International Mammalian Genome Society. He's on a roll!"
+- year: 2026
+  date: "March"
+  text: "Jenny Merritt gets an NIH K99 fellowship AND accepts a faculty job offer from WashU!"
+- year: 2026
+  date: "February 12"
+  text: "Lochlan Krupa is [featured on the Columbia College website](https://www.college.columbia.edu/news/day-life-lab-lochlan-krupa-cc-26) for his work in the lab that led to a first-author publication."
+- year: 2026
+  date: "January"
+  text: "Wyatt receives a travel scholarship for the 39th International Mammalian Genome Conference."
+- year: 2026
+  date: "January"
+  text: "Wyatt receives the Rosemary Grant Advanced Award from the Society for the Study of Evolution."
+
+- year: 2025
+  date: "September 19"
+  text: "Our lab's work with robots and animations to study betta behavior is featured in [The Transmitter](https://www.thetransmitter.org/social-behavior/robots-marry-natural-neuroscience-experimental-control-to-probe-animal-interactions/)."
+- year: 2025
+  date: "September"
+  text: "Kip Lacy starts his postdoc in the lab as an NIH F32 fellow."
+- year: 2025
+  date: "September"
+  text: "Camille Brown starts her (E3B) PhD in the lab. Godspeed!"
+- year: 2025
+  date: "August"
+  text: "Lab receives an R01 from NICHD to study how allopregnanediol promotes parental care."
+- year: 2025
+  date: "August"
+  text: "Lab receives a [Hypothesis Fund](https://www.hypothesisfund.org/portfolio) gift to study the evolutionary forces and genetic changes that shape genomic imprinting and affect healthy development."
+- year: 2025
+  date: "May"
+  text: "Peter Gorman won the Bridges and Sturtevant Thesis Prize in Biology and was the Valedictorian of the School of General Studies at Columbia. So proud of you :)"
+- year: 2025
+  date: "May 1"
+  text: "Yuta received fellowships from the Japan Society for the Promotion of Science (JSPS) and the Leon Levy Foundation. Congratulations!"
+- year: 2025
+  date: "January"
+  text: "Congratulations to Claire and the other authors on the publication of the paper on aggressive visual communication in betta fish in [Cell Reports](https://doi.org/10.1016/j.celrep.2024.115208)."
+
+- year: 2024
+  date: "October 15"
+  text: "Science publishes a [beautiful video feature](https://www.science.org/content/article/what-puts-fight-fighting-fish) on Claire's and Pei's work on visual communication and aggression in betta."
+- year: 2024
+  date: "September 1"
+  text: "Sam joins the lab as research assistant. Welcome, Sam!"
+- year: 2024
+  date: "May 1"
+  text: "We published a pre-print about aggressive visual communication in Siamese fighting fish on [bioRxiv](https://www.biorxiv.org/content/10.1101/2024.04.29.591330v1)."
+- year: 2024
+  date: "April 4"
+  text: "The [blog of the Genetics Society of America](https://genestogenomes.org/scientists-pinpoint-the-fight-in-fighting-chickens/) covered our paper on evolution of gamecocks."
+- year: 2024
+  date: "March 13"
+  text: "Natalie's and Jenny's paper about the Evolution of a novel adrenal cell type that promotes parental care was accepted in Nature today. Congratulations everyone. :)"
+- year: 2024
+  date: "March 10"
+  text: "Wyatt won the poster prize at the [TAGC meeting](https://genetics-gsa.org/tagc/) in Washington, DC!!! We are so proud of you. :)"
+- year: 2024
+  date: "January 15"
+  text: "Paula joins the lab as postdoc. Welcome, Paula!"
+
+- year: 2023
+  date: "December 13"
+  text: "Columbia Magazine's coverage of our work to identify [neural circuits for aggression in Betta fish](https://magazine.columbia.edu/article/what-triggers-male-rage-betta-fish-may-hold-clues)."
+- year: 2023
+  date: "December 8"
+  text: "ZI's coverage of Claire Everett's work [Investigating Aggression in Betta fish](https://zuckermaninstitute.columbia.edu/artist-investigates-aggression-fish)."
+- year: 2023
+  date: "December 6"
+  text: "ZI's coverage of our new paper about the [genomics of fighting and nongame chicken](https://zuckermaninstitute.columbia.edu/fighting-chickens-offer-clues-genetic-origins-aggression)."
+- year: 2023
+  date: "October 16"
+  text: "Yuta joins the lab as postdoc. Welcome, Yuta!"
+- year: 2023
+  date: "August 21"
+  text: "We published a pre-print about the genomics of fighting and nongame chicken on [bioRxiv](https://www.biorxiv.org/content/10.1101/2023.08.16.553562v1)."
+- year: 2023
+  date: "August 8"
+  text: "Pei received a prestigious NIH Pathway to Independence Award (K99). So proud of you, Pei. :-)"
+- year: 2023
+  date: "July 21"
+  text: "The lab's paper on genetic manipulation in betta fish is out in [Frontiers in Genome Editing](https://www.frontiersin.org/articles/10.3389/fgeed.2023.1167093/full). Awesome work, everyone. :-)"
+- year: 2023
+  date: "March 27"
+  text: "Amy received a prestigious NIH Pathway to Independence Award (K99). Congratulations, Amy. :-)"
+- year: 2023
+  date: "February 16"
+  text: "We published a pre-print about genetic manipulation of betta fish on [bioRxiv](https://www.biorxiv.org/content/10.1101/2023.02.16.528733v1)."
+
+- year: 2022
+  date: "October 17"
+  text: "The lab's paper about parental behavior trajectories in four species of Peromyscus is out in [PLoS ONE](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0276052)."
+- year: 2022
+  date: "March 11"
+  text: "The lab's paper about genomic consequences of Betta fish domestication is finally out in [Science Advances](https://www.science.org/doi/10.1126/sciadv.abm4950). Congratulations, everyone. :-)"
+- year: 2022
+  date: "February 1"
+  text: "Joseph received a prestigious [Kellett Fellowship](https://urf.columbia.edu/fellowship/kellett-fellowships) to pursue a MPhil in Computational Biology at Cambridge University, UK. Congratulations, Joseph. :-)"
+
+- year: 2021
+  date: "November 24"
+  text: "We published a new pre-print on [bioRxiv](https://www.biorxiv.org/content/10.1101/2021.11.23.469656v2) on how to infer parent-offspring relationships in inbred populations."
+- year: 2021
+  date: "September 1"
+  text: "Wyatt joins the lab as PhD student in the E3B program. Welcome, Wyatt!"
+- year: 2021
+  date: "June 28"
+  text: "Alec joins the lab as research assistant. Welcome, Alec!"
+- year: 2021
+  date: "April 30"
+  text: "The lab's first ever pre-print was uploaded on [bioRxiv](https://doi.org/10.1101/2021.04.29.442030). It is about the genomic consequences of Betta fish domestication."
+- year: 2021
+  date: "March 15"
+  text: "Josh joins the lab as a postdoc. Welcome, Josh!"
+- year: 2021
+  date: "February 17"
+  text: "The new [TWIN](https://youtu.be/7QrtiEYjmBc) about the connection between the Microbiome and Neurodevelopment is out."
+
+- year: 2020
+  date: "December 3"
+  text: "Jenny is selected as a Junior Fellow of the Simons Society of Fellows. Congratulations, Jenny!"
+- year: 2020
+  date: "October 1"
+  text: "Jenny joins the lab as postdoc. Welcome, Jenny!"
+- year: 2020
+  date: "August 1"
+  text: "Jan re-joins the lab as postdoc supported by an [Early Postdoc.Mobility Fellowship](https://www.snf.ch/de/f6JZyI4uQ1mNeq3J/foerderung/foerderung/ehemalige-foerderungsinstrumente/early-postdoc-mobility) of the Swiss National Science Foundation. Congratulations and welcome back, Jan!"
+- year: 2020
+  date: "April 18"
+  text: "The new [TWIN Podcast](https://www.microbe.tv/twin/twin-5/) is out, this time talking about Anosmia connected to Covid-19."
+- year: 2020
+  date: "April 13"
+  text: "New [review article](https://www.annualreviews.org/doi/abs/10.1146/annurev-genom-111219-080427) published on how behavior is being shaped by genetic variation."
+- year: 2020
+  date: "April 1"
+  text: "Elaine was admitted to the Laidlaw Undergraduate Research Program to support her work in the lab during the summer. Congratulations, Elaine!"
+- year: 2020
+  date: "March 31"
+  text: "Kimberly received an Honorable Mention for the NSF GRFP. Congratulations, Kim!"
+- year: 2020
+  date: "January 9"
+  text: "Andrés again joins the [TWIN Podcast](http://www.microbe.tv/twin/twin-4/) covering ACBARs, virus-like capsids that transfer genetic information between neurons."
+- year: 2020
+  date: "January 2"
+  text: "Review article with Darcy Kelley on vocal communication in Xenopus frogs [published](https://www.jneurosci.org/content/40/1/22)."
+
+- year: 2019
+  date: "November 5"
+  text: "Andrés talks about work in the lab and about synaptic transmission and plasticity in the new [podcast \"This Week In Neuroscience\" (TWIN)](http://www.microbe.tv/twin/twin-2/)."
+- year: 2019
+  date: "August 29"
+  text: "Magdalen and her work are featured on the Barnard College [YouTube channel](http://www.youtube.com/watch?v=R20pr6tELxk)."
+- year: 2019
+  date: "August 16"
+  text: "Pei-Yin starts her postdoc in the lab, Hiroki (E3B MA Program) joins the lab."
+- year: 2019
+  date: "August 1"
+  text: "Kim (NB&B) starts her PhD in the lab."
+- year: 2019
+  date: "April 1"
+  text: "Christoph starts his postdoc in the lab."
+- year: 2019
+  date: "March 31"
+  text: "Claire received an Honorable Mention for the NSF GRFP. Congratulations, Claire!"
+- year: 2019
+  date: "February 19"
+  text: "Andrés is named a 2019 Sloan Research Fellow in Neuroscience. [News here](https://sloan.org/fellowships/2019-Fellows)."
+- year: 2019
+  date: "February 1"
+  text: "Young Mi joins the lab as Research Assistant."
+- year: 2019
+  date: "January"
+  text: "Amy is selected as a Junior Fellow of the Simons Society of Fellows. Congratulations, Amy!"
+
+- year: 2018
+  date: "August 20"
+  text: "Claire (NB&B) joins the lab as PhD student."
+- year: 2018
+  date: "July 1"
+  text: "Madison re-joins the lab as Research Assistant."
+- year: 2018
+  date: "May 15"
+  text: "Andrés is awarded a Klingenstein-Simons Fellowship Award in Neuroscience."
+- year: 2018
+  date: "April 4"
+  text: "Andrés is named a Searle Scholar. [News here](https://zuckermaninstitute.columbia.edu/how-genes-shape-behavior)."
+- year: 2018
+  date: "March 19"
+  text: "Amy starts her postdoc in the lab."
+- year: 2018
+  date: "March 1"
+  text: "Emily joins the lab for her undergraduate thesis."
+- year: 2018
+  date: "January 15"
+  text: "Magdalen joins the lab as part of her senior neuroscience thesis project."
+
+- year: 2017
+  date: "September 1"
+  text: "Natalie (E3B) starts her PhD in the lab, Madison joins the lab for her undergraduate thesis."
+- year: 2017
+  date: "August 1"
+  text: "Lab opens!"
