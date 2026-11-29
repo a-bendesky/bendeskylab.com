@@ -13,14 +13,29 @@
 # ─────────────────────────────────────────────────────────────────────────────
 
 - year: 2026
+  date: "December"
+  text: "Arielle Fogel joins the lab as a postdoc."
+- year: 2026
+  date: "October"
+  text: "Emily Isko joins the lab as a postdoc."
+- year: 2026
+  date: "September"
+  text: "Gabe Graham joins the lab as a (NBB) PhD student."
+- year: 2026
   date: "May"
-  text: "Lochlan receives two of the most important awards for undergrads in biological sciences, the Bridges-Sturtevant Award, and the Dobzhansky Award for his work in the lab!"
+  text: "The lab receives an award from the NSF."
+- year: 2026
+  date: "May"
+  text: "[Lochlan](https://zuckermaninstitute.columbia.edu/science-life-lochlan-krupa) receives two of the most important awards for undergrads in biological sciences, the Bridges-Sturtevant Award, and the Dobzhansky Award for his work in the lab!"
 - year: 2026
   date: "May"
   text: "Another award for Wyatt! This time the [Ecological, Evolutionary, and Conservation Genomics Research Award](https://www.theaga.org/#:~:text=David%20Tian-,Wyatt%20Tour%C3%A9,-April%20Wallace) from the American Genetic Association."
 - year: 2026
   date: "April"
   text: "Wyatt receives the [Verne Chapman Young Scientist Award](https://www.imgs.org/trainee-awards#:~:text=Department%20of%20Zoology.-,M.%20Wyatt%20Tour%C3%A9%20of,-Dr.%20Andr%C3%A9s%20Bendesky%E2%80%99s) from the International Mammalian Genome Society. He's on a roll!"
+- year: 2026
+  date: "April"
+  text: "Josh Greene gets an NIH K08 Clinician Investigator Award!"
 - year: 2026
   date: "March"
   text: "Jenny Merritt gets an NIH K99 fellowship AND accepts a faculty job offer from WashU!"
