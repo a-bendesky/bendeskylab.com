@@ -4,6 +4,8 @@
 #   then:  their role in the lab and where they went next
 # ─────────────────────────────────────────────────────────────────────────────
 
+- name: Yuta Mabuchi
+  then: Postdoc, then scientist at Otsuka Pharmaceutical
 - name: Fin Sterner
   then: Research Assistant
 - name: Zach Mayer
