@@ -20,14 +20,13 @@
     was a Helen Hay Whitney Fellow at Harvard. He is interested in neuroscience and
     evolution. He is an investigator in the
     [Zuckerman Mind Brain Behavior Institute](https://zuckermaninstitute.columbia.edu/)
-    and Associate Professor of
-    [Ecology, Evolution and Environmental Biology](https://e3b.columbia.edu/).
+    and Associate Professor of [Ecology and Evolution](https://e3b.columbia.edu/)
 
 - name: Alina Irvine
   role: Research Assistant and Lab Manager
   photo: alina-irvine.jpg
   email: ai2591@columbia.edu
-  bio: Alina majored in Neuroscience at Swarthmore and wants to be a physician.
+  bio: Alina majored in Neuroscience at Swarthmore and wants to be a physician
 
 - name: Camille Brown
   role: E3B PhD Student
@@ -35,16 +34,40 @@
   email: camille.brown@columbia.edu
   bio: >-
     Camille majored in Biology and Radiation Physics at UT Austin and is interested
-    in the evolution of behavior.
+    in the evolution of behavior
 
+- name: Arielle Fogel
+  role: Postdoc
+  photo: arielle-fogel.jpg
+  email: asf224@cornell.edu
+  bio: >-
+    Arielle received her PhD from Duke.
+    She is interested in hybridization and the effects of inbreeding on multiple traits and on fitness
+    
+- name: Gabe Graham
+  role: NBB PhD Student
+  photo: gabe-graham.jpg
+  email: gjg2134@cumc.columbia.edu
+  bio: >-
+    Gabe majored in Psychology at UIUC working in the lab of Justin Rhodes.
+    He is interested in the evolutionary and developmental mechanisms that underly promiscuity and monogamy
+    
 - name: Joshua Greene
   role: Postdoc
   photo: joshua-greene.jpg
   email: joshua.greene@nyspi.columbia.edu
   bio: >-
     Josh received his MD from Cornell and PhD from Rockefeller in the Bargmann lab.
-    He is studying the evolution and neuro of the sympathetic nervous system.
+    He is studying the evolution and neuro of the sympathetic nervous system
 
+- name: Emily Isko
+  role: Postdoc
+  photo: emily-isko.jpg
+  email: eci2119@columbia.edu
+  bio: >-
+    Emily received her PhD from Cold Spring Harbor Laboratory.
+    She is interested in understanding how development shapes species-specific biology and behavior
+    
 - name: Kip Lacy
   role: Postdoc
   photo: kip-lacy.jpg
@@ -52,15 +75,7 @@
   bluesky: https://bsky.app/profile/mendelslols.bsky.social
   bio: >-
     Kip received his PhD from Rockefeller working in the lab of Daniel Kronauer.
-    He is studying the evolution of genomic imprinting.
-
-- name: Yuta Mabuchi
-  role: Postdoc
-  photo: yuta-mabuchi.jpg
-  email: ym3032@columbia.edu
-  bio: >-
-    Yuta received his PhD from Cornell University. He is interested in studying the
-    molecular and neuronal basis of parental behavior in Peromyscus.
+    He is studying the evolution of genomic imprinting
 
 - name: Jennifer Merritt
   role: Postdoc
@@ -69,27 +84,27 @@
   bluesky: https://bsky.app/profile/jennymerritt.bsky.social
   bio: >-
     Jenny received her PhD from Emory University. She is studying the evolution of
-    hormonal systems of Peromyscus.
+    hormonal systems of _Peromyscus_
 
 - name: Pei-Yin Shih
   role: Postdoc
   photo: pei-yin-shih.jpg
   email: ps3121@columbia.edu
   bio: >-
-    Pei received her PhD from Caltech working in the lab of Paul Sternberg. She is
-    studying the genetic basis of aggression in Betta splendens.
+    Pei received her PhD from Caltech working in the lab of Paul Sternberg.
+    She is studying the genetic basis of aggression in betta fish
 
 - name: Wyatt Toure
-  role: PhD Student (E3B program)
+  role: E3B PhD Student
   photo: wyatt-toure.jpg
   email: mt3215@columbia.edu
   bio: >-
-    Wyatt received his B.Sc. from Concordia University and his M.Sc. from McGill
-    University. He is trying to solve Darwin's mystery of mysteries.
+    Wyatt received his BSc from Concordia University and his MSc from McGill
+    University. He is trying to solve Darwin's mystery of mysteries
 
 - name: Julio Bendesky
   role: Lab Mascot
   photo: julio-bendesky.jpg
   bio: >-
-    Julio is a dachshund and really good at detecting and retrieving food (that
-    belongs to others).
+    Julio is really good at finding and retrieving food (that
+    belongs to others)
